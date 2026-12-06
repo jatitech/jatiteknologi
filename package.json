@@ -23,12 +23,12 @@
     "prepare": "vp config && void prepare"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@astrojs/cloudflare": "^14.4.9",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/cloudflare": "^14.4.10",
+    "@astrojs/sitemap": "^3.7.7",
     "@axe-core/playwright": "^4.14.0",
     "@cloudflare/oxlint-config": "0.1.0",
     "@iconify-json/lucide": "^1.2.160",
